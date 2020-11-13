@@ -4,6 +4,8 @@
 ※ ダウンロードした語学講座のファイルは著作権法で許されている範囲内でご利用ください。               
 ※ このページは更新中です。                   
 
+[CS-Englishビルド手順(ubuntu編)](https://github.com/CSReviser/CS-English/wiki/ubuntu%E3%83%93%E3%83%AB%E3%83%89%E6%89%8B%E9%A0%86)               
+
 [［お知らせ］](https://github.com/CSReviser/CS-English/wiki/お知らせ)
 
 [最新版](https://csreviser.github.io/CaptureStream/)      
