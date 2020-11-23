@@ -10,7 +10,7 @@
 
 [最新版](https://csreviser.github.io/CaptureStream/)      
 
-[類似アプリ](https://github.com/CSReviser/CaptureStream/wiki/類似アプリ)      
+[類似アプリ](https://github.com/CSReviser/CS-English/wiki/類似アプリ)      
 
 [英語版Wikiホームページ](https://github.com/CSReviser/CS-English/wiki)      
 
