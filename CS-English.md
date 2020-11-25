@@ -19,7 +19,7 @@
 ### [対応講座](https://github.com/CSReviser/CS-English/wiki/%E5%AF%BE%E5%BF%9C%E8%AC%9B%E5%BA%A7)
 ### [使い方](https://github.com/CSReviser/CS-English/wiki/%E4%BD%BF%E3%81%84%E6%96%B9)                   
 ### [システム要件](https://github.com/CSReviser/CS-English/wiki/%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E8%A6%81%E4%BB%B6)     
-### **[ダウンロード](https://github.com/CSReviser/CS-English/wiki/%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89)**                       
+### **[リリース情報](https://github.com/CSReviser/CS-English/wiki/%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89)**                       
 ### **[ビルド手順(ubuntu編)](https://github.com/CSReviser/CS-English/wiki/ubuntu%E3%83%93%E3%83%AB%E3%83%89%E6%89%8B%E9%A0%86)**                          
 ### **[制限事項](https://github.com/CSReviser/CS-English/wiki/%E5%88%B6%E9%99%90%E4%BA%8B%E9%A0%85)**
 ### **[FAQ](https://github.com/CSReviser/CS-English/wiki/FAQ)**
