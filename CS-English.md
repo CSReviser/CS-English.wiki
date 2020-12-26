@@ -23,7 +23,7 @@
 ### **[ビルド手順(ubuntu編)](https://github.com/CSReviser/CS-English/wiki/ubuntu%E3%83%93%E3%83%AB%E3%83%89%E6%89%8B%E9%A0%86)**                          
 ### **[制限事項](https://github.com/CSReviser/CS-English/wiki/%E5%88%B6%E9%99%90%E4%BA%8B%E9%A0%85)**
 ### **[FAQ](https://github.com/CSReviser/CS-English/wiki/FAQ)**
-### **[掲示板-Discations](https://github.com/CSReviser/CS-English/discussions)**               
+### **[掲示板-Discussions](https://github.com/CSReviser/CS-English/discussions)**               
 ### **[トラブルシュート](https://github.com/CSReviser/CS-English/wiki/%E3%83%88%E3%83%A9%E3%83%96%E3%83%AB%E3%82%B7%E3%83%A5%E3%83%BC%E3%83%88)**
 ### **[音声形式mp3](https://github.com/CSReviser/CaptureStream/wiki/%E9%9F%B3%E5%A3%B0%E5%BD%A2%E5%BC%8Fmp3)**
 ### **[スクリーンショット](https://github.com/CSReviser/CS-English/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88)**
