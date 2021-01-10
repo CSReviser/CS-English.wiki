@@ -2,6 +2,8 @@
 こちらは[OSDN](https://osdn.net/projects/capturestream/)からの派生版で英語講座に特化しており、オリジナル作者による改版ではない事にご注意下さい。  
 尚、2020年度のNHKゴガクHPのリニューアル(らじる★らじる)には非対応です。らじる配信講座をご希望の方は対応アプリをご利用ください。[類似アプリ](https://github.com/CSReviser/CS-English/wiki/類似アプリ)                
 ※ ダウンロードした語学講座のファイルは著作権法で許されている範囲内でご利用ください。               
+[［NHKゴガクのお知らせ］](https://www2.nhk.or.jp/gogaku/topics.cgi)   
+※ NHKの語学講座の放送日時やストリーミングの日程変更は[NHKゴガクのお知らせ](https://www2.nhk.or.jp/gogaku/topics.cgi) をご確認下さい。                     
 ※ このページは更新中です。                   
 
 [CS-Englishビルド手順(ubuntu編)](https://github.com/CSReviser/CS-English/wiki/ubuntu%E3%83%93%E3%83%AB%E3%83%89%E6%89%8B%E9%A0%86)               
