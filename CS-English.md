@@ -1,7 +1,7 @@
 ようこそ CS-English wiki へ!  
 こちらは[OSDN](https://osdn.net/projects/capturestream/)からの派生版で英語講座に特化しており、オリジナル作者による改版ではない事にご注意下さい。  
 尚、2020年度のNHKゴガクHPのリニューアル(らじる★らじる)には非対応です。らじる配信講座をご希望の方は対応アプリをご利用ください。[類似アプリ](https://github.com/CSReviser/CS-English/wiki/類似アプリ)                
-※ ダウンロードした語学講座のファイルは著作権法で許されている範囲内でご利用ください。               
+※ 録音した語学講座のファイルは著作権法で許されている範囲内でご利用ください。               
 [［NHKゴガクのお知らせ］](https://www2.nhk.or.jp/gogaku/topics.cgi)   
 ※ NHKの語学講座の放送日時やストリーミングの日程変更は[NHKゴガクのお知らせ](https://www2.nhk.or.jp/gogaku/topics.cgi) をご確認下さい。                     
 ※ このページは更新中です。                   
