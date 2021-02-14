@@ -2,5 +2,5 @@ CS-Englishはリリースバイナリ(実行ファイル)は提供せず、利�
 また、オリジナルアプリの作者様はMacintoshで開発されていたようですので、お使いのMacintoshでソースファイルからビルドすれば動作する可能性はあります。            
 Macintoshをお使いの方はご自身の環境でソースファイルからビルドして、お試しください。              
   
-### **[CS-Englishリリース](https://github.com/CSReviser/CS-English/releases)**  
-### **[CS-Multリリース](https://github.com/CSReviser/CS-Mult/releases)**
+- ### **[CS-Englishリリース](https://github.com/CSReviser/CS-English/releases)**  
+- ### **[CS-Multリリース](https://github.com/CSReviser/CS-Mult/releases)**
