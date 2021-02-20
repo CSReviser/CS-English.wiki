@@ -8,4 +8,4 @@
    - OSが32bit版
        
 1. 実行環境に合わせてバイナリをビルドする         
-    [ubuntu向けのビルド手順](https://github.com/CSReviser/CS-English/wiki/ubuntu%E3%83%93%E3%83%AB%E3%83%89%E6%89%8B%E9%A0%86) 
+    [ubuntu向けのビルド手順](https://github.com/CSReviser/CS-English/wiki/ubuntu%E3%83%93%E3%83%AB%E3%83%89%E6%89%8B%E9%A0%86)を参考にしてご自身で環境に合わせてバイナリをビルドして下さい。 
