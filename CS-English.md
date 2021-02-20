@@ -6,7 +6,7 @@
 ※ NHKの語学講座の放送日時やストリーミングの日程変更は[NHKゴガクのお知らせ](https://www2.nhk.or.jp/gogaku/topics.cgi) をご確認下さい。                     
 ※ このページは更新中です。                   
 
-[Linux系OSでの使用について](https://github.com/CSReviser/CS-English/wiki/Linux)
+[Linux系OSでの使用について](https://github.com/CSReviser/CS-English/wiki/Linux)       
 [CS-Englishビルド手順(ubuntu編)](https://github.com/CSReviser/CS-English/wiki/ubuntu%E3%83%93%E3%83%AB%E3%83%89%E6%89%8B%E9%A0%86)               
 
 [［お知らせ］](https://github.com/CSReviser/CS-English/wiki/お知らせ)
