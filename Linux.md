@@ -10,8 +10,9 @@
 1. WineでWindows版バイナリを実行            
    - リリースバイナリが動作しない
    - OSが32bit版          
-     - #### **[CS-Englishリリース](https://github.com/CSReviser/CS-English/releases)**  
-     - #### **[CS-Multリリース](https://github.com/CSReviser/CS-Mult/releases)**              
+上記に該当する場合にはWineを使ってWindows版を実行させることをお試し下さい。
+     - [CS-Englishリリース](https://github.com/CSReviser/CS-English/releases)  
+     - [CS-Multリリース](https://github.com/CSReviser/CS-Mult/releases)              
        
 1. 実行環境に合わせてバイナリをビルドする         
     [ubuntu向けのビルド手順](https://github.com/CSReviser/CS-English/wiki/ubuntu%E3%83%93%E3%83%AB%E3%83%89%E6%89%8B%E9%A0%86)を参考にしてご自身で環境に合わせてバイナリをビルドして下さい。 
