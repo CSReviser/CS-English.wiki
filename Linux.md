@@ -2,8 +2,8 @@
 
 1. ubuntu版リリースバイナリを使う             
 64bit版のOSであれば、ubuntu版のバイナリが動作する可能性があります。              
-      - #### **[CS-Englishリリース](https://github.com/CSReviser/CS-English/releases)**  
-     - #### **[CS-Multリリース](https://github.com/CSReviser/CS-Mult/releases)**              
+      - [CS-Englishリリース](https://github.com/CSReviser/CS-English/releases)  
+      - [CS-Multリリース](https://github.com/CSReviser/CS-Mult/releases)              
           
 
 
