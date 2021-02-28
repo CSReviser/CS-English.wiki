@@ -1,7 +1,7 @@
 全てのLinux系OSで利用出来る訳ではありませんが、動作する可能性はあります。
 
 1. ubuntu版リリースバイナリを使う             
-64bit版のOSであれば、ubuntu版のバイナリが動作する可能性があります。              
+64bit版のLinux系OSであれば、ubuntu版のバイナリが動作する可能性があります。              
       - [CS-Englishリリース](https://github.com/CSReviser/CS-English/releases)  
       - [CS-Multリリース](https://github.com/CSReviser/CS-Mult/releases)              
           
