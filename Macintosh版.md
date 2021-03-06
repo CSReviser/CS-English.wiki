@@ -5,7 +5,7 @@ Macintoshをお使いの方はご自身の環境でソースファイルから�
 - ### **[CS-Englishリリース](https://github.com/CSReviser/CS-English/releases)**  
 - ### **[CS-Multリリース](https://github.com/CSReviser/CS-Mult/releases)**              
 
-※ macOSやLinux ＯＳでWindowsアプリを動作させる「Wine」を使ってWindows版を動作させる方法もあります。
+※ macOSやLinux OSでWindowsアプリを動作させる「Wine」を使ってWindows版を動作させる方法もあります。
 UbuntuでWineを使ってWindows版が動作することは確認済みです。macOS環境がないので動作確認出来ませんが、動作する可能性はあります。参考にmacOSでWineを使ってWindowsアプリを動作させる例のサイトのリンクを貼っておきます。            
 
 [Wine 4 を利用してmacOSでWindowsアプリを動かそう](https://weblabo.oscasierra.net/wine4-macos/)                               
