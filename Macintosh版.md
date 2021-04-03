@@ -1,7 +1,7 @@
 CS-Englishはリリースバイナリ(実行ファイル)は提供せず、利用者がご自身の利用環境に合わせて各自でビルドすることを想定しています。Macintoshの環境がないのでバイナリ(実行ファイル)を実際に動作させて評価できないことがその理由の一つです。動作確認はできませんが、githubの「Actions」機能を使って「macos-latest」環境でビルドできることは確認済みです。                                    
 また、オリジナルアプリの作者様はMacintoshで開発されていたようですので、お使いのMacintoshでソースファイルからビルドすれば動作する可能性はあります。            
 Macintoshをお使いの方はご自身の環境でソースファイルからビルドして、お試しください。              
- githubの「Actions」機能を使って「macos-latest」環境でビルドした実行ファイルは以下からダウンロード出来ます。            
+ githubの「Actions」機能を使って「macos-latest」環境でビルドしたバイナリファイルは以下からダウンロード出来ます。            
 - ### **[CS-Englishリリース](https://github.com/CSReviser/CS-English/releases)**  
 - ### **[CS-Multリリース](https://github.com/CSReviser/CS-Mult/releases)**              
 
