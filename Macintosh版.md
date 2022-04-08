@@ -4,7 +4,7 @@ Macintoshをお使いの方はご自身の環境でソースファイルから�
  githubの「Actions」機能を使って「macos-latest」環境でビルドしたバイナリファイルは以下からダウンロード出来ます。            
 - ### **[CS-Englishリリース](https://github.com/CSReviser/CS-English/releases)**  
 - ### **[CS-Multリリース](https://github.com/CSReviser/CS-Mult/releases)**              
-※　macOSでの語学講座CSの動作について情報提唱をお願い致します。[Discussions](https://github.com/CSReviser/CS-English/discussions)             
+※　macOSでの語学講座CSの動作について情報提供をお願い致します。[Discussions](https://github.com/CSReviser/CS-English/discussions)             
 ※　2022/04現在の最新版ではffmpegのパスが不正のようです。macOS環境がないので検証できません。ご協力お願いします。        
 
 ※macOSやLinux OSでWindowsアプリを動作させる「Wine」の公式版は最近のmacOSでは使えないようですが、[「WineskinServer」](https://github.com/Gcenx/WineskinServer)でWin32アプリを最新のmacOS上で動作させることができる可能性があるようです。       
