@@ -16,11 +16,13 @@
 　　　ファイルパス入力が大変なので「CS-English.app」をターミナルのウインドウにdrag&dropしてください。             
 ![image](https://user-images.githubusercontent.com/46049273/163382247-e77f6c7d-eab2-44ca-9739-f6c8faf76dd8.png)
 
+              
 ４．Enterで実行、パスワードを聞かれますのでログインパスワードを入力、表示されませんがenterで実行します。                      
 　　プロンプトに戻れば実行済みです。                       
 　　CS-English.appをcontrolキーを押しながらクリック、メニューから「開く」                          
 ![image](https://user-images.githubusercontent.com/46049273/163382813-7f6f3b64-0dc1-4457-a3d4-74dec0589587.png)
 
+                      
 ５．確認ダイアログが出ますので開くを押してください。これでCS-Englishが立ち上がります。                          
 　　必ず下記を最初にやってください。                   
 　　メニューのカスタマイズから保存フォルダを選んで音声データを保存するフォルダを設定してください。                
