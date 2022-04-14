@@ -1,4 +1,5 @@
 ここのMac版のインストール手順はMacユーザーの方の[Twitterの投稿](https://twitter.com/mtssthr/status/1514400745357213697?s=20&t=BXwelvn-kS3kNz3elhbUDw)を流用させていただいています。ご協力に感謝します。                          　　　
+※「CS-English」を例に記載していますが、「CS-English」と記載の部分は「CS-Mult」や旧アプリ名など使用するファイルに応じて読み替えてください。              
 
 １．設定の確認/変更（事前準備）                             
 　　Macのシステム環境設定の            
