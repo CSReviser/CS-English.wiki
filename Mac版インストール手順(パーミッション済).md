@@ -1,5 +1,5 @@
 パーミッション済のdmgファイルを使ったインストール手順を[Twitterの投稿](https://twitter.com/Miiaaenglish/status/1515131329112858626?s=20&t=fKw38ZN5fkIG9q911hDAFw)で情報提供いただきました。この手順は情報提供いただいた内容に基づいて作成しています。        
-「CS-English」の場合を例に記載していますが「CS-Mult」、旧名称アプリの場合は読み替えてください。             
+※「CS-English」を例に記載していますが、「CS-English」と記載の部分は「CS-Mult」や旧アプリ名など使用するファイルに応じて読み替えてください。             
 [パーミッション操作が必要なインストール手順はこちら](https://github.com/CSReviser/CS-English/wiki/Mac%E7%89%88%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E6%89%8B%E9%A0%86)をご確認ください。
 
 
