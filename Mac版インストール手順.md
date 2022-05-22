@@ -1,4 +1,4 @@
-<2022/04/16追記>パーミッション済のdmgファイルを使ったインストール手順を[Twitterの投稿](https://twitter.com/Miiaaenglish/status/1515131329112858626?s=20&t=fKw38ZN5fkIG9q911hDAFw)で情報提供いただきました。後ほど、こちらの手順も見直します。                 
+<2022/05/22修正>[Twitterの投稿](https://twitter.com/Miiaaenglish/status/1515131329112858626?s=20&t=fKw38ZN5fkIG9q911hDAFw)で情報提供いただきましたパーミッション済のdmgファイルを使ったインストール手順を[こちら](https://github.com/CSReviser/CS-English/wiki/Mac%E7%89%88%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E6%89%8B%E9%A0%86(%E3%83%91%E3%83%BC%E3%83%9F%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3%E6%B8%88))に記載しました。                 
 ここのMac版のインストール手順はMacユーザーの方の[Twitterの投稿](https://twitter.com/mtssthr/status/1514400745357213697?s=20&t=BXwelvn-kS3kNz3elhbUDw)を流用させていただいています。ご協力に感謝します。                                        
 ※「CS-English」を例に記載していますが、「CS-English」と記載の部分は「CS-Mult」や旧アプリ名など使用するファイルに応じて読み替えてください。              
 
