@@ -1,6 +1,6 @@
 ようこそ 語学講座CS【English】 wiki へ!  
 こちらは[OSDN](https://osdn.net/projects/capturestream/)からの派生版で英語講座に特化したアプリであり、オリジナル作者による改版ではない事にご注意下さい。  
-尚、「らじる★らじる」(聴き逃し)配信には非対応です。「らじる★らじる」(聴き逃し)配信講座をご希望の方は対応アプリをご利用ください。[類似アプリ](https://github.com/CSReviser/CS-English/wiki/類似アプリ)                
+「らじる★らじる」(聴き逃し)配信には2022年11月から対応しました。「らじる★らじる」(聴き逃し)配信で全講座をご希望の方は対応アプリをご利用ください。[類似アプリ](https://github.com/CSReviser/CS-English/wiki/類似アプリ)                
 ※ 録音した語学講座のファイルは著作権法で許されている範囲内でご利用ください。               
 [［NHKゴガクのお知らせ］](https://www2.nhk.or.jp/gogaku/topics.cgi)   
 ※ NHKの語学講座の放送日時やストリーミングの日程変更は[NHKゴガクのお知らせ](https://www2.nhk.or.jp/gogaku/topics.cgi) をご確認下さい。                     
